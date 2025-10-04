@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SST Asesoría y Consultoria - Soluciones Virtuales en Seguridad y Salud</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-color: #0a192f;
+            background-image: linear-gradient(135deg, #0a192f 0%, #172a46 100%);
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.2), 0 4px 6px -2px rgba(249, 115, 22, 0.1);
+        }
+        .feature-card, .course-card {
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+        .feature-card:hover, .course-card:hover {
+            transform: translateY(-5px);
+            border-color: #fb923c;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border-left-color: #fff;
+            animation: spin 1s ease infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-900">
+                <span class="text-orange-500">SST</span> Asesoría y Consultoria
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#solucion" class="text-gray-600 hover:text-orange-500 transition">Nuestra Solución</a>
+                <a href="#servicios" class="text-gray-600 hover:text-orange-500 transition">Servicios</a>
+                <a href="#cursos" class="text-gray-600 hover:text-orange-500 transition">Cursos</a>
+                <a href="#ia-diagnostico" class="text-gray-600 hover:text-orange-500 transition">Diagnóstico IA</a>
+                <a href="#planes" class="text-gray-600 hover:text-orange-500 transition">Planes</a>
+                <a href="#contacto" class="text-gray-600 hover:text-orange-500 transition">Contacto</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu" class="w-6 h-6 text-gray-600"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#solucion" class="block py-2 text-gray-600 hover:text-orange-500">Nuestra Solución</a>
+            <a href="#servicios" class="block py-2 text-gray-600 hover:text-orange-500">Servicios</a>
+            <a href="#cursos" class="block py-2 text-gray-600 hover:text-orange-500">Cursos</a>
+            <a href="#ia-diagnostico" class="block py-2 text-gray-600 hover:text-orange-500">Diagnóstico IA</a>
+            <a href="#planes" class="block py-2 text-gray-600 hover:text-orange-500">Planes</a>
+            <a href="#contacto" class="block py-2 text-gray-600 hover:text-orange-500">Contacto</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero-bg text-white py-20 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Transformamos la Seguridad y Salud en el Trabajo</h1>
+                <p class="text-lg md:text-xl text-orange-300 mb-8 max-w-3xl mx-auto">Consultoría y capacitación <span class="bg-orange-500/20 text-orange-300 font-bold px-2 py-1 rounded">100% virtual</span> e innovadora, accesible y gamificada para tu empresa.</p>
+                <a href="#contacto" class="cta-button bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full text-lg inline-block">
+                    Solicita una Asesoría Virtual
+                </a>
+            </div>
+        </section>
+
+        <!-- Problems Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">¿Tu empresa enfrenta estos desafíos?</h2>
+                <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Identificamos los obstáculos más comunes en la gestión de SST y te ofrecemos una solución digital y efectiva.</p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-6">
+                        <i data-lucide="shield-x" class="w-16 h-16 mx-auto text-orange-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Normativa Compleja</h3>
+                        <p class="text-gray-600">La legislación de SST es confusa y difícil de aplicar. El riesgo de multas es alto.</p>
+                    </div>
+                    <div class="p-6">
+                        <i data-lucide="trending-down" class="w-16 h-16 mx-auto text-orange-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Baja Motivación</h3>
+                        <p class="text-gray-600">Las capacitaciones tradicionales son teóricas y poco atractivas, generando bajo interés en los equipos.</p>
+                    </div>
+                    <div class="p-6">
+                        <i data-lucide="dollar-sign" class="w-16 h-16 mx-auto text-orange-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Costos y Tiempos</h3>
+                        <p class="text-gray-600">La consultoría presencial es costosa y requiere una logística que no siempre es accesible.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section id="solucion" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Nuestra Solución: Plataforma Integral SST</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Hemos creado un ecosistema totalmente virtual para que la gestión de SST sea dinámica, efectiva y medible.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="feature-card bg-white p-8 rounded-lg shadow-md text-center">
+                        <i data-lucide="gamepad-2" class="w-16 h-16 mx-auto text-orange-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Aula Virtual Gamificada</h3>
+                        <p class="text-gray-600">Aumentamos la motivación y retención del conocimiento a través de cursos interactivos, retos y recompensas.</p>
+                    </div>
+                    <div class="feature-card bg-white p-8 rounded-lg shadow-md text-center">
+                        <i data-lucide="award" class="w-16 h-16 mx-auto text-orange-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Certificación Digital</h3>
+                        <p class="text-gray-600">Validamos el aprendizaje con certificaciones respaldadas por convenios con universidades y ministerios.</p>
+                    </div>
+                    <div class="feature-card bg-white p-8 rounded-lg shadow-md text-center">
+                        <i data-lucide="layout-dashboard" class="w-16 h-16 mx-auto text-orange-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Dashboards en Tiempo Real</h3>
+                        <p class="text-gray-600">Monitorea en línea el avance de tus equipos, el nivel de cumplimiento y los indicadores clave de SST.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Servicios Virtuales para tu Empresa</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Ofrecemos soluciones completas para garantizar el cumplimiento y la seguridad en tu organización, todo en línea.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <!-- Image for Services Section - Virtual Classroom -->
+                        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80" alt="Aula Virtual SST" class="rounded-lg shadow-lg aspect-video object-cover">
+                    </div>
+                    <div>
+                        <div class="mb-6">
+                            <h4 class="text-xl font-semibold flex items-center mb-2"><i data-lucide="file-check-2" class="w-6 h-6 mr-2 text-orange-500"></i>Asesoría y Consultoría Remota</h4>
+                            <p class="text-gray-600">Te guiamos de forma remota en la implementación y mantenimiento de tu Sistema de Gestión de SST, acorde a la Ley N° 29783.</p>
+                        </div>
+                         <div class="mb-6">
+                            <h4 class="text-xl font-semibold flex items-center mb-2"><i data-lucide="video" class="w-6 h-6 mr-2 text-orange-500"></i>Cursos Virtuales Prácticos</h4>
+                            <p class="text-gray-600">Acceso a un catálogo de cursos online, flexibles y enfocados en la aplicación práctica para distintos roles y riesgos.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold flex items-center mb-2"><i data-lucide="siren" class="w-6 h-6 mr-2 text-orange-500"></i>Planes de Defensa Civil</h4>
+                            <p class="text-gray-600">Elaboramos digitalmente planes de contingencia e implementamos los protocolos necesarios para las inspecciones ITSE.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="cursos" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Nuestros Cursos Virtuales Destacados</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Capacita a tu equipo con contenido interactivo, práctico y accesible desde cualquier lugar y en cualquier momento.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Course Card 1 -->
+                    <div class="course-card bg-white rounded-lg shadow-md flex flex-col overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1621244439343-6c78b82c78a6?auto=format&fit=crop&w=600&q=80" alt="Lucha Contra Incendios" class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-semibold mb-2">Manejo de Extintores y Lucha Contra Incendios</h3>
+                            <p class="text-gray-600 flex-grow mb-4">Aprende a identificar tipos de fuego y a utilizar el extintor correcto en una emergencia.</p>
+                            <a href="#" class="mt-auto text-orange-500 font-semibold hover:underline self-start">Ver más</a>
+                        </div>
+                    </div>
+                    <!-- Course Card 2 -->
+                    <div class="course-card bg-white rounded-lg shadow-md flex flex-col overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1627993355208-de009f4a584d?auto=format&fit=crop&w=600&q=80" alt="Primeros Auxilios" class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-semibold mb-2">Primeros Auxilios y RCP Básico</h3>
+                            <p class="text-gray-600 flex-grow mb-4">Adquiere habilidades vitales para responder eficazmente ante accidentes y emergencias médicas.</p>
+                            <a href="#" class="mt-auto text-orange-500 font-semibold hover:underline self-start">Ver más</a>
+                        </div>
+                    </div>
+                    <!-- Course Card 3 -->
+                    <div class="course-card bg-white rounded-lg shadow-md flex flex-col overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1554242232-a527f8150a5f?auto=format&fit=crop&w=600&q=80" alt="Ergonomía" class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-xl font-semibold mb-2">Ergonomía y Prevención de Trastornos Musculoesqueléticos</h3>
+                            <p class="text-gray-600 flex-grow mb-4">Mejora la postura y el diseño del puesto de trabajo para evitar lesiones a largo plazo.</p>
+                            <a href="#" class="mt-auto text-orange-500 font-semibold hover:underline self-start">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gemini AI Diagnosis Section -->
+        <section id="ia-diagnostico" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">Diagnóstico de Riesgos con IA</h2>
+                <p class="text-gray-600 mb-8 max-w-2xl mx-auto">Describe brevemente tu negocio o actividad principal y nuestra IA, entrenada en SST, identificará los riesgos potenciales más relevantes.</p>
+                <div class="max-w-2xl mx-auto bg-gray-50 p-8 rounded-lg shadow-md">
+                    <textarea id="business-description" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-orange-500 focus:border-orange-500" placeholder="Ej: Somos una pequeña panadería artesanal con 10 empleados. Usamos hornos industriales, amasadoras y realizamos reparto a domicilio."></textarea>
+                    <button id="gemini-button" class="mt-6 cta-button bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full text-lg inline-flex items-center justify-center w-full md:w-auto">
+                        <span id="button-text">✨ Identificar Riesgos Potenciales</span>
+                        <div id="button-spinner" class="spinner hidden ml-3"></div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section id="planes" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Planes de Suscripción Sectorizados</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Contenido y asesoría adaptada a los riesgos y normativas específicas de tu industria.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Plan Minería -->
+                    <div class="border border-gray-200 rounded-lg p-8 flex flex-col bg-white">
+                        <i data-lucide="gem" class="w-12 h-12 text-orange-500 mb-4"></i>
+                        <h3 class="text-2xl font-semibold mb-2">Minería</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Capacitación y consultoría enfocada en los altos estándares de seguridad del sector minero.</p>
+                        <a href="#contacto" class="mt-auto text-orange-500 font-semibold hover:underline">Consultar Plan</a>
+                    </div>
+                    <!-- Plan Construcción -->
+                    <div class="border border-gray-200 rounded-lg p-8 flex flex-col bg-white">
+                        <i data-lucide="hard-hat" class="w-12 h-12 text-orange-500 mb-4"></i>
+                        <h3 class="text-2xl font-semibold mb-2">Construcción</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Planes específicos para la gestión de riesgos en obras y cumplimiento de la norma G.050.</p>
+                        <a href="#contacto" class="mt-auto text-orange-500 font-semibold hover:underline">Consultar Plan</a>
+                    </div>
+                    <!-- Plan Transporte -->
+                    <div class="border border-gray-200 rounded-lg p-8 flex flex-col bg-white">
+                        <i data-lucide="truck" class="w-12 h-12 text-orange-500 mb-4"></i>
+                        <h3 class="text-2xl font-semibold mb-2">Transporte</h3>
+                        <p class="text-gray-600 mb-6 flex-grow">Soluciones para la seguridad vial, manejo de carga y salud ocupacional de los conductores.</p>
+                        <a href="#contacto" class="mt-auto text-orange-500 font-semibold hover:underline">Consultar Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contacto" class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                 <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Hablemos de tu Proyecto</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Completa el formulario y uno de nuestros especialistas se pondrá en contacto contigo para una asesoría virtual gratuita.</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-gray-50 p-8 rounded-lg shadow-md">
+                    <form>
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nombre</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-orange-500 focus:border-orange-500">
+                            </div>
+                            <div>
+                                <label for="company" class="block text-sm font-medium text-gray-700 mb-1">Empresa</label>
+                                <input type="text" id="company" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-orange-500 focus:border-orange-500">
+                            </div>
+                        </div>
+                         <div class="mb-6">
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-orange-500 focus:border-orange-500">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">¿Cómo podemos ayudarte?</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-orange-500 focus:border-orange-500"></textarea>
+                        </div>
+                        <div class="text-center">
+                             <button type="submit" class="cta-button bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-12 rounded-full text-lg">
+                                Enviar Mensaje
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-2"><span class="text-orange-500">SST</span> Asesoría y Consultoria</h3>
+                    <p class="text-gray-400">Innovación en Seguridad y Salud para empresas en crecimiento.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-2">Navegación</h4>
+                    <ul class="space-y-1 text-gray-400">
+                        <li><a href="#solucion" class="hover:text-orange-400">Nuestra Solución</a></li>
+                        <li><a href="#servicios" class="hover:text-orange-400">Servicios</a></li>
+                        <li><a href="#cursos" class="hover:text-orange-400">Cursos</a></li>
+                        <li><a href="#planes" class="hover:text-orange-400">Planes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-2">Contacto</h4>
+                    <ul class="space-y-1 text-gray-400">
+                        <li><i data-lucide="mail" class="inline w-4 h-4 mr-2"></i> info@sstasesoria.com</li>
+                        <li><i data-lucide="phone" class="inline w-4 h-4 mr-2"></i> +51 987 654 321</li>
+                        <li><i data-lucide="map-pin" class="inline w-4 h-4 mr-2"></i> Perú (Servicio 100% Virtual)</li>
+                    </ul>
+                     <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="facebook"></i></a>
+                     </div>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; 2024 SST Asesoría y Consultoria. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gemini Result Modal -->
+    <div id="result-modal" class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 hidden p-4">
+        <div class="bg-white rounded-lg shadow-2xl w-full max-w-2xl max-h-[90vh] flex flex-col">
+            <div class="p-6 flex justify-between items-center border-b">
+                <h3 class="text-2xl font-bold text-gray-800 flex items-center"><i data-lucide="shield-check" class="w-8 h-8 mr-3 text-orange-500"></i>Análisis de Riesgos Potenciales</h3>
+                <button id="close-modal-button" class="text-gray-500 hover:text-gray-800">
+                    <i data-lucide="x" class="w-8 h-8"></i>
+                </button>
+            </div>
+            <div id="modal-content" class="p-8 overflow-y-auto text-left">
+                <!-- Content from Gemini will be inserted here -->
+            </div>
+            <div class="p-6 bg-gray-50 border-t rounded-b-lg text-center">
+                 <a href="#contacto" id="contact-from-modal" class="cta-button bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full text-lg inline-block">
+                    Contactar a un Experto
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Gemini API integration
+        const geminiButton = document.getElementById('gemini-button');
+        const businessDescription = document.getElementById('business-description');
+        const buttonText = document.getElementById('button-text');
+        const buttonSpinner = document.getElementById('button-spinner');
+
+        const resultModal = document.getElementById('result-modal');
+        const modalContent = document.getElementById('modal-content');
+        const closeModalButton = document.getElementById('close-modal-button');
+        const contactFromModal = document.getElementById('contact-from-modal');
+
+        geminiButton.addEventListener('click', async () => {
+            const description = businessDescription.value;
+            if (!description.trim()) {
+                alert('Por favor, describe tu empresa antes de continuar.');
+                return;
+            }
+
+            setLoading(true);
+
+            try {
+                const resultText = await callGeminiAPI(description);
+                modalContent.innerHTML = resultText;
+                resultModal.classList.remove('hidden');
+            } catch (error) {
+                console.error('Error calling Gemini API:', error);
+                modalContent.innerHTML = `<p class="text-red-500">Lo sentimos, ha ocurrido un error al procesar tu solicitud. Por favor, intenta de nuevo más tarde.</p>`;
+                resultModal.classList.remove('hidden');
+            } finally {
+                setLoading(false);
+            }
+        });
+
+        async function callGeminiAPI(description) {
+            const apiKey = ""; // API key will be provided by the environment
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            const systemPrompt = "Actúa como un consultor experto en Seguridad y Salud en el Trabajo (SST) en Perú. Basado en la siguiente descripción de una empresa, identifica 5 riesgos laborales potenciales clave y sugiere una medida de control básica para cada uno. Formatea tu respuesta en HTML usando una lista no ordenada (`<ul>`) con viñetas atractivas. Cada elemento de la lista (`<li>`) debe contener el riesgo en negrita (`<strong>`) seguido de la medida de control sugerida. Sé conciso y profesional. Tu respuesta debe ser clara y fácil de entender para alguien que no es experto.";
+
+            const payload =
+            {
+                contents: [{
+                    parts: [{
+                        text: `${systemPrompt}\n\nDescripción de la empresa: ${description}`
+                    }]
+                }],
+            };
+            
+            // Exponential backoff for retries
+            let response;
+            let retries = 3;
+            let delay = 1000;
+            for (let i = 0; i < retries; i++) {
+                try {
+                    response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (response.ok) break;
+                } catch (error) {
+                    if (i === retries - 1) throw error;
+                }
+                await new Promise(res => setTimeout(res, delay));
+                delay *= 2;
+            }
+
+
+            if (!response.ok) {
+                throw new Error(`API request failed with status ${response.status}`);
+            }
+
+            const result = await response.json();
+            const candidate = result.candidates?.[0];
+            
+            if (candidate && candidate.content?.parts?.[0]?.text) {
+                return candidate.content.parts[0].text;
+            } else {
+                // Check for safety ratings block
+                if(candidate && candidate.finishReason === 'SAFETY') {
+                    return `<p class="text-red-600 font-semibold">La descripción proporcionada no pudo ser procesada por motivos de seguridad. Por favor, reformula tu descripción evitando lenguaje que pueda ser considerado sensible.</p><p>Esto puede ocurrir si la descripción contiene detalles de actividades de muy alto riesgo o información que nuestro sistema de seguridad interpreta como peligrosa.</p>`;
+                }
+                return '<p class="text-gray-600">No se pudo generar un análisis. Por favor, intenta con una descripción diferente.</p>';
+            }
+        }
+
+        function setLoading(isLoading) {
+            if (isLoading) {
+                buttonText.classList.add('hidden');
+                buttonSpinner.classList.remove('hidden');
+                geminiButton.disabled = true;
+                geminiButton.classList.add('opacity-75', 'cursor-not-allowed');
+            } else {
+                buttonText.classList.remove('hidden');
+                buttonSpinner.classList.add('hidden');
+                geminiButton.disabled = false;
+                geminiButton.classList.remove('opacity-75', 'cursor-not-allowed');
+            }
+        }
+
+        // Modal close logic
+        closeModalButton.addEventListener('click', () => {
+            resultModal.classList.add('hidden');
+        });
+        contactFromModal.addEventListener('click', () => {
+             resultModal.classList.add('hidden');
+        });
+        resultModal.addEventListener('click', (e) => {
+            if (e.target === resultModal) {
+                resultModal.classList.add('hidden');
+            }
+        });
+
+    </script>
+</body>
+</html>
+
